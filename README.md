@@ -1,2 +1,5 @@
-# rehafty-projekty
-Rehafty projekty – darmowe jednokolorowe wzory haftu maszynowego (.PES)
+# Rehafty projekty
+
+Galeria 102 darmowych, jednokolorowych wzorów haftu maszynowego w formacie .PES.
+
+Strona: https://be7aas-alt.github.io/rehafty-projekty/
