@@ -7,7 +7,7 @@
   var reset = document.getElementById("reset");
   var total = cards.length;
   var cat = "all";
-  var valid = { all: true, K: true, P: true, B: true, D: true, I: true };
+  var valid = { all: true, K: true, P: true, B: true, D: true, I: true, Z: true, S: true };
 
   function fold(value) {
     return String(value || "")
